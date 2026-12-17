@@ -23,6 +23,10 @@ to Do:
     ├── next.config.ts
     └── package.json
 
+v.4.1.8
+
+- update next.js 16.5.2
+
 v.4.1.7
 
 - update next.js 16.5
